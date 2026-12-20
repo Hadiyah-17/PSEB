@@ -1,0 +1,174 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Crumbs Bakery</title>
+    <link rel="stylesheet" href="{% static 'home/style.css' %}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2>Sweet Crumbs</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Menu</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <h1>Freshly Baked Happiness!</h1>
+            <p>Delicious cakes, cookies and pastries made with love.</p>
+            <a href="#services" class="btn">Explore Our Menu</a>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <h2>Our Special Menu</h2>
+
+            <div class="service-container">
+                <div class="card">
+                    <h3>Chocolate Cake</h3>
+                    <p>Rich and creamy chocolate cake.</p>
+                    <span>Rs. 1200</span>
+                </div>
+
+                <div class="card">
+                    <h3>Vanilla Cupcakes</h3>
+                    <p>Soft cupcakes with vanilla frosting.</p>
+                    <span>Rs. 250</span>
+                </div>
+
+                <div class="card">
+                    <h3>Fresh Cookies</h3>
+                    <p>Crunchy and delicious cookies.</p>
+                    <span>Rs. 150</span>
+                </div>
+
+                <div class="card">
+                    <h3>Chocolate Brownies</h3>
+                    <p>Soft brownies with rich chocolate.</p>
+                    <span>Rs. 300</span>
+                </div>
+
+                <div class="card">
+                    <h3>Donuts</h3>
+                    <p>Fresh donuts with sweet toppings.</p>
+                    <span>Rs. 200</span>
+                </div>
+
+                <div class="card">
+                    <h3>Fresh Bread</h3>
+                    <p>Warm and freshly baked bread.</p>
+                    <span>Rs. 180</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing" id="pricing">
+            <h2>Our Packages</h2>
+
+            <div class="service-container">
+                <div class="card">
+                    <h3>Basic</h3>
+                    <p>6 Cupcakes</p>
+                    <h3>Rs. 1200</h3>
+                </div>
+
+                <div class="card popular">
+                    <span class="badge">Popular</span>
+                    <h3>Standard</h3>
+                    <p>1 Pound Cake + 6 Cupcakes</p>
+                    <h3>Rs. 2500</h3>
+                </div>
+
+                <div class="card">
+                    <h3>Premium</h3>
+                    <p>Custom Cake + 12 Cupcakes</p>
+                    <h3>Rs. 4000</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section class="reviews">
+            <h2>Customer Reviews</h2>
+
+            <div class="service-container">
+                <div class="card">
+                    <h3>Ayesha</h3>
+                    <p>★★★★★</p>
+                    <p>Amazing cakes and wonderful taste!</p>
+                </div>
+
+                <div class="card">
+                    <h3>Fatima</h3>
+                    <p>★★★★★</p>
+                    <p>Fresh products and great service.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Ali</h3>
+                    <p>★★★★</p>
+                    <p>Best brownies in town!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact" id="contact">
+            <h2>Contact Us</h2>
+
+            <form>
+                <label>Name</label>
+                <input type="text" placeholder="Your name" required>
+
+                <label>Email</label>
+                <input type="email" placeholder="Your email" required>
+
+                <label>Phone</label>
+                <input type="tel" placeholder="Your phone number">
+
+                <label>Message</label>
+                <textarea placeholder="Your message"></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+        <!-- Location -->
+        <!-- <section class="location">
+            <h2>Find Us</h2>
+            <iframe
+                src="https://www.google.com/maps?q=Bahawalpur%20Pakistan&output=embed"
+                width="100%"
+                height="250"
+                style="border:0;"
+                loading="lazy">
+            </iframe>
+        </section> -->
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Sweet Crumbs Bakery</h3>
+        <p>Bahawalpur, Pakistan</p>
+        <p>Phone: 0300-1234567</p>
+        <p>Opening Hours: 9 AM - 10 PM</p>
+        <p>© 2026 Sweet Crumbs Bakery</p>
+    </footer>
+
+</body>
+</html>
